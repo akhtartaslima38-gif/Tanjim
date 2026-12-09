@@ -1,2 +1,2 @@
-# Tanjim
-Omi
+#Tanjim
+
